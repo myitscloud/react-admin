@@ -4650,6 +4650,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tiptap/core@npm:^3.30.4":
+  version: 3.30.4
+  resolution: "@tiptap/core@npm:3.30.4"
+  peerDependencies:
+    "@tiptap/pm": 3.30.4
+  checksum: 51cc37a296eee4b1ec0b969bf1c5a95a29793533d976a0085db15b033b4ac6d5e2765a94225a19266fb1c4eec403ec712ea4aa84cb67269d51cd41ce431b28b7
+  languageName: node
+  linkType: hard
+
 "@tiptap/extension-blockquote@npm:^2.0.3":
   version: 2.0.3
   resolution: "@tiptap/extension-blockquote@npm:2.0.3"
@@ -16628,7 +16637,7 @@ __metadata:
     "@mui/icons-material": "npm:^5.16.12"
     "@mui/material": "npm:^5.16.12"
     "@testing-library/react": "npm:^15.0.7"
-    "@tiptap/core": "npm:^2.0.3"
+    "@tiptap/core": "npm:^3.30.4"
     "@tiptap/extension-color": "npm:^2.0.3"
     "@tiptap/extension-highlight": "npm:^2.0.3"
     "@tiptap/extension-image": "npm:^2.0.3"
